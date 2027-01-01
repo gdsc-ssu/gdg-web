@@ -1,0 +1,7 @@
+dist/
+.wrangler/
+.dev.vars
+.env
+.env.*
+node_modules/
+worker-configuration.d.ts
